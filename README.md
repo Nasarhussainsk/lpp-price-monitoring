@@ -3,7 +3,7 @@
 Python + MySQL pipeline that monitors marketplace listings and flags any product **advertised below its Lowest Permitted Price (LPP)**. It stores the monitoring results in MySQL and generates a professional **violation letter** (HTML email with the full CSV attached).
 
 > All data in this repository is **synthetic**. Real client data is not included.
-
+[View the project walkthrough (PDF)](LPP_Price_Monitoring_Screenshots.pdf)
 ## The problem
 Brands set a MAP (Minimum Advertised Price) and an LPP for every SKU. Sellers on marketplaces such as Amazon, Flipkart, eBay and Snapdeal sometimes advertise below LPP, across several regions and currencies. Checking this by hand is slow, so this project automates detection and reporting.
 
